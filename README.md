@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ori 👋</h1>
 
-<p align="center">Cybersecurity student | Building my first homelab</p>
+<p align="center">Cybersecurity student | Building my first homelab | Looking for my first tech role</p>
 
 ## What I've built
 
