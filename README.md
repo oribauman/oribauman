@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ori</h1>
 
-<!--
-**oribauman/oribauman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Cybersecurity student | Building my first homelab</p>
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**My Homelab**
+- Private remote access (VPN) and a firewall
+- File storage with Nextcloud, running in Docker
+- Backups, verified with restore tests
+
+## Currently learning
+
+Linux, Bash, and networking
