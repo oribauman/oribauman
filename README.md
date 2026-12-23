@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ori</h1>
+<h1 align="center">Hi, I'm Ori 👋</h1>
 
 <p align="center">Cybersecurity student | Building my first homelab</p>
 
